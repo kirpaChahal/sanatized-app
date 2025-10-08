@@ -360,26 +360,7 @@ function Home({ onGoEtitles }) {
   const next = () => goToSlide(currentSlide + 1);
   const prev = () => goToSlide(currentSlide - 1);
 
-  // Botcopy injection (your new bot)
-  useEffect(() => {
-    const CONTAINER_ID = "botcopy-embedder-d7lcfheammjct";
-    const BOT_ID = "68dd6e0fc95958483dc98a4e";
-    if (document.getElementById(CONTAINER_ID)) return;
-    const botDiv = document.createElement("div");
-    botDiv.id = CONTAINER_ID;
-    botDiv.className = "botcopy-embedder-d7lcfheammjct";
-    botDiv.setAttribute("data-botId", BOT_ID);
-    document.body.appendChild(botDiv);
-    const s = document.createElement("script");
-    s.type = "text/javascript";
-    s.async = true;
-    s.src = "https://widget.botcopy.com/js/injection.js";
-    document.getElementById(CONTAINER_ID).appendChild(s);
-    return () => {
-      const el = document.getElementById(CONTAINER_ID);
-      if (el && el.parentNode) el.parentNode.removeChild(el);
-    };
-  }, []);
+  
 
   // Scroll reveal
   useEffect(() => {
