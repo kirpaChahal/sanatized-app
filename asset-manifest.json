@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/sanatized-app/static/css/main.24f32a41.css",
-    "main.js": "/sanatized-app/static/js/main.bb2e526b.js",
+    "main.js": "/sanatized-app/static/js/main.2ddad89f.js",
     "static/js/453.90f2802c.chunk.js": "/sanatized-app/static/js/453.90f2802c.chunk.js",
     "index.html": "/sanatized-app/index.html",
     "main.24f32a41.css.map": "/sanatized-app/static/css/main.24f32a41.css.map",
-    "main.bb2e526b.js.map": "/sanatized-app/static/js/main.bb2e526b.js.map",
+    "main.2ddad89f.js.map": "/sanatized-app/static/js/main.2ddad89f.js.map",
     "453.90f2802c.chunk.js.map": "/sanatized-app/static/js/453.90f2802c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.24f32a41.css",
-    "static/js/main.bb2e526b.js"
+    "static/js/main.2ddad89f.js"
   ]
 }
